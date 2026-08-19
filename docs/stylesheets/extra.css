@@ -1,0 +1,25 @@
+:root {
+  --ghu-purple: #8957e5;
+  --ghu-blue: #388bfd;
+  --ghu-cyan: #39c5cf;
+  --ghu-indigo: #6e40c9;
+}
+
+.md-header {
+  background: linear-gradient(120deg, var(--ghu-indigo), var(--ghu-purple), var(--ghu-blue));
+}
+
+.hero-media {
+  background: linear-gradient(120deg, var(--ghu-indigo), var(--ghu-purple), var(--ghu-blue), var(--ghu-cyan));
+  border-radius: 1rem;
+  margin: 0 0 1.25rem;
+  overflow: hidden;
+}
+
+.hero-media img {
+  display: block;
+  height: auto;
+  max-height: 24rem;
+  object-fit: cover;
+  width: 100%;
+}
