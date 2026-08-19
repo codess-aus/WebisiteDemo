@@ -1,0 +1,33 @@
+site_name: WebisiteDemo
+site_description: Responsive and accessible GitHub Pages site built with MkDocs
+site_url: https://codess-aus.github.io/WebisiteDemo/
+
+theme:
+  name: material
+  features:
+    - navigation.top
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - About: about.md
+
+extra_css:
+  - stylesheets/extra.css

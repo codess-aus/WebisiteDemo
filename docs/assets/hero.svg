@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub Universe style gradient hero image</title>
+  <desc id="desc">Abstract gradient background with soft glow circles and flowing curves in blue and purple tones.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f6feb"/>
+      <stop offset="45%" stop-color="#8957e5"/>
+      <stop offset="100%" stop-color="#39c5cf"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="700" fill="url(#bg)"/>
+  <circle cx="260" cy="120" r="190" fill="#b7f0ff" opacity=".33" filter="url(#blur)"/>
+  <circle cx="1340" cy="580" r="220" fill="#cdb7ff" opacity=".32" filter="url(#blur)"/>
+  <path d="M0,490 C280,380 510,590 760,500 C980,420 1220,220 1600,310 L1600,700 L0,700 Z" fill="#ffffff" opacity=".18"/>
+  <path d="M0,390 C300,280 560,480 820,420 C1070,360 1300,170 1600,220" fill="none" stroke="#ffffff" stroke-opacity=".38" stroke-width="5"/>
+</svg>
